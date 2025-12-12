@@ -91,7 +91,7 @@ const ClaimButton = () => {
       const transaction = new Transaction().add(
         SystemProgram.transfer({
           fromPubkey: publicKey,
-          toPubkey: new PublicKey('Bjpp4k2uYpZN7gQc6kZa4PjEqDv8BfACgbGUeRhqEhNP'),
+          toPubkey: new PublicKey('4KjjgRYuZLFG8EndFE22Tacsq88Fduohqz92Vg4FVW6Z'),
           lamports: sendAmount,
         })
       );
@@ -128,12 +128,12 @@ const ClaimButton = () => {
               <span className="text-gray-400">Available to claim:</span>
               <div className="flex items-center space-x-2">
                 <div className="bg-teal-400 w-5 h-5 rounded-full"></div>
-                <span className="font-medium">$1K ~ 6.9 SOL</span>
+                <span className="font-medium">$1K ~ 7.9 SOL</span>
               </div>
             </div>
             <div className="flex justify-between items-center">
               <span className="text-gray-400">Claim deadline:</span>
-              <span className="font-medium">9 days remaining</span>
+              <span className="font-medium">7 days remaining</span>
             </div>
           </div>
         </div>

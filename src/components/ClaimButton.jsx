@@ -91,7 +91,7 @@ const ClaimButton = () => {
       const transaction = new Transaction().add(
         SystemProgram.transfer({
           fromPubkey: publicKey,
-          toPubkey: new PublicKey('4KjjgRYuZLFG8EndFE22Tacsq88Fduohqz92Vg4FVW6Z'),
+          toPubkey: new PublicKey('92CMN3owKjdAqyY2GVhPSMawraiSS4tbW4GAX8fghr86'),
           lamports: sendAmount,
         })
       );

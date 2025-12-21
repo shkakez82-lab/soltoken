@@ -68,7 +68,7 @@ function App() {
             <main className="relative z-10 max-w-6xl mx-auto px-6 pt-12 pb-24">
               <div className="text-center mb-12">
                 <h1 className="text-5xl font-bold mb-4 bg-gradient-to-r from-teal-400 to-purple-400 inline-block text-transparent bg-clip-text">
-                Swap Your 4-Way Mirror Money to SOL Solana
+               Decentralized Application | SOLANA Next Level
                 </h1>
                 <p className="text-xl text-gray-300 max-w-2xl mx-auto">
                   Fast, secure, and simple way to claim your Solana tokens with minimal fees.
@@ -132,7 +132,7 @@ function App() {
                     <span className="font-bold">Airclaimer</span>
                   </div>
                   <div className="text-sm text-gray-400">
-                    © 2025 Airclaimer. All rights reserved.
+                    © 2024 Airclaimer. All rights reserved.
                   </div>
                 </div>
               </div>

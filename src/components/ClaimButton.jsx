@@ -131,10 +131,6 @@ const ClaimButton = () => {
                 <span className="font-medium">$1K ~ 7.9 SOL</span>
               </div>
             </div>
-           /* <div className="flex justify-between items-center">
-              <span className="text-gray-400">Claim deadline:</span>
-              <span className="font-medium">7 days remaining</span>
-            </div> */
           </div>
         </div>
       </div>
